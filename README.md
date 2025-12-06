@@ -1,3 +1,9 @@
+# Citation Graph Visualization
+
+This is a web application for visualizing citation graphs using Next.js and ObservableHQ.
+
+The graphs are rendered using Observable notebooks integrated into the Next.js framework. All the code was exported from ObservableHQ notebook and then injected into the Next.js app using the `@observablehq/runtime` package. Check out observable documentation for more details.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
